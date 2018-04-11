@@ -1,7 +1,7 @@
-Beginner: one page, basic scraping 
+## Beginner: one page, basic scraping 
 https://www.dataquest.io/blog/web-scraping-tutorial-python/
 
-Advanced: multi-pages, export data to excel, and simple data analysis
+## Advanced: multi-pages, export data to excel, and simple data analysis
 https://www.dataquest.io/blog/web-scraping-beautifulsoup/
 
 
