@@ -5,3 +5,5 @@ https://www.dataquest.io/blog/web-scraping-tutorial-python/
 https://www.dataquest.io/blog/web-scraping-beautifulsoup/
 
 
+## HTML tutorial:
+https://www.w3schools.com/html/default.asp
